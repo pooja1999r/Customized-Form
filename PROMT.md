@@ -1,0 +1,9 @@
+- Create a form JSON that supports text, number, select, checkbox, nested objects, and repeating arrays.
+- Configure Tailwind CSS with the application.
+- Fix the TypeScript error in `FormComponent.tsx` where section mapping type was incompatible.
+- Update types and form handling for `maxLength` (phone number field).
+- Create a `useReducer` hook and handle form state with it.
+- Add validation for all attributes and handle validation in the form component.
+- Ensure age cannot be negative.
+- Disable submit button until all required fields are filled and valid.
+- Support custom input in field section and ensure form handles it with minimal changes.
